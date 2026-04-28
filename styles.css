@@ -395,6 +395,7 @@ nav li:nth-of-type(4) > a:hover {
     padding: 1rem 4rem;
 }
 
+/* indicate button is disabled */
 #event-date-selector li:last-of-type {
     opacity: 50%;
 }
@@ -474,8 +475,14 @@ hr {
 #treasures-selected li {
     display: flex;
     justify-content: space-between;
-    gap: 1rem;
+    gap: 2rem;
     margin-top: 1rem;
+}
+
+#treasures-selected li span {
+    display: inline-block;
+    text-align: right;
+    width: 40%;
 }
 
 /* cart total calculator table */
