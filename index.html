@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hinagap Treasures</title>
+
+    <!-- sets page icon -->
+    <link rel="icon" href="./assets/brand/HT-icon.png">
+
+    <!-- links to CSS and JavaScript files -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- included defer attribute to script to ensure html page loads fully before any JavaScript code is triggered -->
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <header>
+        <!-- heading 1 is visually hidden but readable for screen readers to maintain logical hierarchy -->
+        <h1 class="sr-only">Hinagap Treasures</h1>
+
+        <!-- page navigation -->
+        <nav>
+            <!-- also visually hidden but readable for screen readers to maintain logical hierarchy -->
+            <h2 class="sr-only">Page Navigation</h2>
+            <ul>
+                <li>
+                    <a href="index.html">
+                        <img src="./assets/brand/HT-logo.svg" alt="Hinagap Treasures top of page">
+                    </a>
+                </li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#pre-order">Pre-Order</a></li>
+                <li><a href="#inquire">Inquire</a></li>
+            </ul>
+        </nav>
+
+        <!-- light/dark mode switcher button -->
+        <button class="mode-switch" id="dark-mode">
+            <img src="./assets/darkMode-icon.svg" alt="Moon as dark mode button icon">
+            <span>Dark Mode</span>
+        </button>
+
+        <button class="mode-switch" id="light-mode">
+            <img src="./assets/lightMode-icon.svg" alt="Sun as light mode button icon">
+            <span>Light Mode</span>
+        </button>
+    </header>
+
+    <main>
+        <section id="about">
+            <div>
+                <h2><span>Welcome to</span> Hinagap Treausres</h2>
+                <p>Your one-stop treasure shop for your <i>anik-anik</i> needs.</p>
+            </div>
+
+            <a href="#pre-order" class="primary-btn">Pre-order Handmade Treasures Now</a>
+
+            <img src="./assets/products-clear/purple-flower.png" alt="Purple flower fuzzy wire charm" class="scattered-products" id="purple-flower">
+
+            <img src="./assets/products-clear/bird-buddy.png" alt="Bird buddy fuzzy wire charm" class="scattered-products" id="bird-buddy">
+
+            <img src="./assets/products-clear/no-face.png" alt="No face character clay charm" class="scattered-products" id="no-face">
+
+            <img src="./assets/products-clear/heart-stack-red.png" alt="Red and white heart hair clip made from fuzzy wire" class="scattered-products" id="heart-stack">
+
+            <img src="./assets/products-clear/onigiri-wrapped.png" alt="Happy onigiri clay charm" class="scattered-products" id="onigiri">
+
+            <img src="./assets/products-clear/blue-flower.png" alt="Blue flower fuzzy wire charm" class="scattered-products" id="blue-flower">
+        </section>
+
+        <!-- upcoming events display section -->
+        <section id="events">
+            <!-- section heading/short description -->
+            <div>
+                <h2>Our Upcoming Events</h2>
+                <p>
+                    We sell our handmade and curated treasures at various art exhibits and events around Cavite, Philippines. Check out where we will be at next!
+                </p>
+            </div>
+
+            <!-- event (product) sections -->
+            <section class="selected-date">
+                <img src="./assets/events/april26-2026.JPG" alt="Tales and Trinkets event poster">
+
+                <div class="event-details">
+                    <p>April 27-29, 2026 @ 10:00 AM to 5:00 PM</p>
+                    <h3>Tales & Trinkets Concession Booth</h3>
+
+                    <p>Location: Mariano Trias Hall (MTH) Court, De La Salle Univeristy - Dasmarinas, Cavite</p>
+                    <p>Treasures available at the event:</p>
+                    <ul>
+                        <li>Assorted Fuzzy Wire Flowers</li>
+                        <li>Fuzzy Wire Keychains</li>
+                        <li>Clay Pins</li>
+                        <li>Assorted Curated Trinkets (keychains, bag charms, etc.)</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="not-selected-date">
+                <img src="" alt="">
+
+                <div class="event-details">
+                    <p>Date, Time</p>
+                    <h3>Event Name</h3>
+
+                    <p>Location: </p>
+                    <p>Treasures available at the event:</p>
+                    <ul>
+                        <li>product 1</li>
+                        <li>product 1</li>
+                        <li>product 1</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- buttons for selecting what event (product) will be shown -->
+            <ul id="event-date-selector">
+                <li>
+                    <button>
+                        <span class="date">April 27-29, 2026</span>
+                        <br>
+                        <span class="location">DLSU-D, Cavite</span>
+                    </button>
+                </li>
+
+                <li>
+                    <button>
+                        <span class="date">To be announced</span>
+                        <br>
+                    </button>
+                </li>
+            </ul>
+        </section>
+
+        <!-- feature option 2: shopping section and cart -->
+        <section id="pre-order">
+            <!-- section heading/short description -->
+            <div>
+                <h2>Pre-Order Handmade Treasures</h2>
+                <p>
+                    Avoid missing out on our most popular handmade treasures at our next event by pre-ordering here! 
+                </p>
+            </div>
+
+            <!-- product/treasures list -->
+            <section id="available-treasures">
+                <h3 class="sr-only">Pre-Order Items</h3>
+
+                <section id="treasure1" class="treasure-listing">
+                    <img src="./assets/products/fuzzy-flower-camellia.JPG" alt="Blue and white camellia flowers made from fuzzy wire.">
+                    <h4>Fuzzy Wire Camella Flower (1pc)</h4>
+                    <p>
+                        ₱ 
+                        <span class="price">55.00</span>
+                    </p>
+
+                    <button class="add-to-cart">
+                    </button>
+                </section>
+
+                <section id="treasure2" class="treasure-listing">
+                    <img src="./assets/products/fuzzy-flower-lily.JPG" alt="Three lily flowers made from fuzzy wire in the colors blue, red, and pink.">
+                    <h4>Fuzzy Wire Lily Flower (1pc)</h4>
+                    <p>
+                        ₱ 
+                        <span class="price">50.00</span>
+                    </p>
+
+                    <button class="add-to-cart">
+                    </button>
+                </section>
+
+                <section id="treasure3" class="treasure-listing">
+                    <img src="./assets/products/fuzzy-flower-double-lily.JPG" alt="Double-petaled yellow lily flower made from fuzzy wire.">
+                    <h4>Fuzzy Wire Double-petaled Lily Flower (1pc)</h4>
+                    <p>
+                        ₱ 
+                        <span class="price">60.00</span>
+                    </p>
+
+                    <button class="add-to-cart">
+                    </button>
+                </section>
+
+                <section id="treasure4" class="treasure-listing">
+                    <img src="./assets/products/clay-pins-sootsprite.JPG" alt="Round, black sootsprite clay pins with eyes and star designs">
+                    <h4>Clay Sootsprite Pin (1pc)</h4>
+                    <p>
+                        ₱ 
+                        <span class="price">98.00</span>
+                    </p>
+
+                    <button class="add-to-cart">
+                    </button>
+                </section>
+
+                <section id="treasure5" class="treasure-listing">
+                    <img src="./assets/products/clay-pins-totoro.JPG" alt="Gray Totoro clay pins">
+                    <h4>Clay Totoro Pin (1pc)</h4>
+                    <p>
+                        ₱ 
+                        <span class="price">98.00</span>
+                    </p>
+
+                    <button class="add-to-cart">
+                    </button>
+                </section>
+            </section>
+
+            <!-- cart section -->
+            <section id="cart">
+                <h3>Your Cart</h3>
+
+                <hr>
+
+                <!-- displays treasures user adds to their cart-->
+                <ul id="treasures-selected">
+                </ul>
+
+                <i id="cart-notice">Your cart is currently empty. Select treasures to pre-order!</i>
+
+                <hr>
+
+                <!-- displays user's order cost computation -->
+                <section id="order-total">
+                    <h4 class="sr-only">Pre-Order Cart Cost</h4>
+
+                    <table>
+                        <tr>
+                            <th>Sub-total</th>
+                            <td>₱ <span id="sub-total">0.00</span></td>
+                        </tr>
+                        <tr>
+                            <th>Service Fee <br>(10% of sub-total)</th>
+                            <td>₱ <span id="handling-fee">0.00</span></td>
+                        </tr>
+                        <tr>
+                            <th>Total Cost</th>
+                            <td>₱ <span id="total-cost">0.00</span></td>
+                        </tr>
+                    </table>
+                </section>
+                
+                <button id="check-out" class="primary-btn">Check Out Pre-Orders</button>
+            </section>
+        </section>
+
+        <!-- form requirement -->
+        <section id="inquire">
+            <div>
+                <h2>Inquire About Custom Orders</h2>
+                <p>We would love to make your dream treasures come true! Reach out to learn about our custom treasure options and pricing.</p>
+                <p>Note: <i>Fields labeled with an asterisk ( <span class="required">*</span> ) are required.</i></p>
+            </div>
+
+            <form id="inquire-form" action="https://wp.zybooks.com/form-viewer.php" method="post" target="_blank">
+                <div>
+                    <!-- full name field -->
+                    <label for="fullName">Full Name (First and Last Name): <span class="required">*</span></label>
+                    <input type="text" name="fullName" id="fullName">
+                    <p class="error hidden">Please enter your first and last name.</p>
+
+                    <!-- preferred contact method section -->
+                    <fieldset>
+                        <legend>Preferred Contat Method <span class="required">*</span></legend>
+
+                        <input type="radio" id="phone" name="contactMethod" value="phone" required checked>
+		                <label for="phone">Phone</label>
+		
+		                <input type="radio" id="email" name="contactMethod" value="email" required>
+		                <label for="email">Email</label>
+                    </fieldset>
+
+                    <!-- phone number field -->
+                    <label for="phoneNumber">Phone <span id="phone-req" class="required">*</span></label>
+	                <input type="tel" name="phoneNumber" id="phoneNumber" autocomplete="tel">
+                    <p class="error hidden">Please enter a valid 11-digit phone number.</p>
+
+                    <!-- email address field -->
+                    <label for="emailAddress">Email <span id="email-req" class="required hidden">*</span></label>
+	                <input type="email" name="emailAddress" id="emailAddress" autocomplete="email">
+                    <p class="error hidden">Please enter a valid email address.</p>
+                </div>
+
+                <div>
+                    <!-- inquiry / user message field -->
+                    <label for="inquiry">Your Inquiry <span class="required">*</span></label>
+	                <textarea name="inquiry" id="inquiry"></textarea>
+                    <p class="error hidden">Please enter a message about your inquiry.</p>
+
+                    <!-- submit form -->
+                    <input type="submit" id="submitInquiry" class="primary-btn">
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <a href="index.html">
+                <img src="./assets/brand/HT-wordmark.svg" alt="Hinagap Treasures home">
+            </a>
+    
+            <!-- shop contact information -->
+            <address>Cavite, Philippines</address>
+            <small>
+                Follow us on Instagram 
+                <a href="https://www.instagram.com/hinagtreasure">@hinagtreasure</a>
+            </small>
+        </div>
+
+        <img src="./assets/brand/HT-icon-outlined-light.svg" alt="Hinagap Treasures baybayin flower logo">
+    </footer>
+</body>
+</html>
