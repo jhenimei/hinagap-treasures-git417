@@ -247,8 +247,8 @@ nav li:nth-of-type(2) {
 }
 
 #light-mode:hover {
-    background-color: var(--text-color-dark);
-    color: var(--accent-color);
+    background-color: var(--accent-color);
+    color: var(--text-color-dark);
 }
 
 /* header nav alignment */
